@@ -1,0 +1,131 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Fondo general */
+}
+
+/* Estructura general similar a la imagen */
+.seccion-superior {
+    background-color: #ffcc99; /* Tono Naranja/Melocotón claro */
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 2px solid #ccc;
+}
+
+.seccion-superior h1 {
+    margin: 0;
+    font-size: 3em;
+}
+
+.seccion-superior p {
+    margin: 5px 0 0 0;
+    font-size: 1.2em;
+}
+
+.seccion-intermedia {
+    background-color: #f7e6b7; /* Tono Amarillo claro/Crema */
+    padding: 30px 0;
+    text-align: center;
+}
+
+.formulario-simulado {
+    width: 60%;
+    margin: 0 auto;
+    background-color: #e0e0e0; /* Fondo interior claro */
+    padding: 20px;
+    border: 1px solid #aaa;
+}
+
+.formulario-simulado h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.campo {
+    margin: 10px 0;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input[type="text"] {
+    width: 50%;
+    padding: 8px;
+    margin: 0 auto;
+    display: block;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.formulario-simulado button {
+    background-color: #99cc99; /* Tono verde claro */
+    color: black;
+    padding: 10px 20px;
+    border: 1px solid #777;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.seccion-informacion {
+    background-color: #d1d1e0; /* Tono lila/lavanda claro */
+    padding: 20px 0;
+}
+
+.bloque-principal {
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+}
+
+.bloque-titulo {
+    flex: 0 0 200px; /* Ancho fijo para el título similar a la celda "PRODUCTO DXN" */
+    background-color: #a0cda0; /* Tono verde/menta */
+    padding: 20px;
+    text-align: center;
+    border-right: 1px solid #ccc;
+}
+
+.bloque-titulo h2 {
+    margin-top: 0;
+    font-size: 2em;
+    color: #111;
+}
+
+.bloque-titulo p {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 10px 0 0 0;
+}
+
+.bloque-contenido {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #e6e6f5; /* Tono lila más claro para el contenido */
+}
+
+.bloque-contenido h3 {
+    color: #444;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+.bloque-contenido p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.seccion-inferior {
+    background-color: #c0c0c0; /* Tono gris claro */
+    text-align: center;
+    padding: 10px 0;
+    border-top: 2px solid #aaa;
+    font-size: 0.9em;
+}
